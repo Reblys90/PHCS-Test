@@ -40,7 +40,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 | **Sync** | Leisten, Makros, Tastenbelegung und HUD von einem Char, einer Vorlage oder einer Sicherung auf andere Chars kopieren: alles, einzeln ausgewählt oder nur für bestimmte Berufe und Rollen. Tastenbelegung nur bei Chars, die nicht eingeloggt sind |
 | **Chars** | Bekannte Chars und die voreingestellte Quelle |
 | **Anzeigen** | Leisten ein- und ausblenden, Leisten und HUD-Elemente mit der Maus verschieben, ausrichten und in der Form ändern, Zwischenstände speichern |
-| **Makros** | Leisten-, Craft- und Klassen-Makros anlegen, Makros sortieren und bearbeiten |
+| **Makros** | Leisten-, Craft- und Klassen-Makros anlegen (Leisten-Makros wahlweise für alle Chars oder nur für einen, die Quellklasse ist je Char wählbar und wird nach dem Sync abgefragt), Makros sortieren und bearbeiten |
 | **Sets** | Ausrüstungssets sortieren und mit der Maus zwischen Gruppen verschieben (**Sets** → **Gruppen** → **Gruppen verwalten**) |
 | **Sicherung** | Chars sichern, wiederherstellen und auf einem anderen PC einspielen, installierte Dalamud-Plugins sichern und zurückholen |
 
@@ -108,7 +108,7 @@ Unter „Zurückholen“ auf derselben Seite spielst du beides wieder ein. „Si
 
 ### Plugins sichern und zurückholen
 
-Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seite „Plugins“. Die Liste bleibt im Plugin oder landet mit „Speichern unter …“ in einer Datei, auf Wunsch auch in der ZIP mit den Chars. Auf dem neuen PC unter „Zurückholen“ laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. In der Datei kannst du je Plugin „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
+Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seite „Plugins“. Die Liste bleibt im Plugin oder landet mit „Speichern unter …“ in einer Datei, auf Wunsch auch in der ZIP mit den Chars. Auf dem neuen PC unter „Zurückholen“ laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. In der Datei kannst du je Plugin „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Bietet ein Plugin gesammelte Daten an, werden sie mitgesichert und beim Zurückholen dazugenommen, ohne Vorhandenes zu ersetzen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
 
 ### Einstellungen
 
@@ -127,7 +127,7 @@ Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seite „Plugins�
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
 **Letzte Anpassungen** (30.12.2026)
-- **Neu:** Im Reiter "Sicherung" die Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
+- **Neu:** Leisten-Makros je Makro für alle Chars oder nur für einen Char, nach dem Sync Abfrage, aus welcher Klasse der Char seine Leisten holt, Gesammelte Daten anderer Plugins mitsichern und wieder dazunehmen, wenn das Plugin es anbietet, Im Reiter "Sicherung" die Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
 - **Verbesserungen:** Sichern und Zurückholen von Chars und Plugins auf je einer Seite, wahlweise im Plugin oder als Datei, Leistenänderungen sind sofort gespeichert und mit "Rückgängig" zurücknehmbar, Einblende-Makros zeigen die Leiste jetzt standardmäßig 5 Sekunden, Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
 - **Hotfix:** Einzelne Plugins lassen sich beim Zurückholen jetzt auch wirklich anhaken, Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 

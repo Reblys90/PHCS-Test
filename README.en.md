@@ -42,7 +42,7 @@ The interface is German on a German game client and English on all others.
 | **Sync** | Copy hotbars, macros, keybinds and HUD from a character, template or backup to other characters: everything, a selection, or only certain jobs and roles. Keybinds only for characters that are not logged in |
 | **Chars** | Known characters and the default source |
 | **HUD** | Show and hide hotbars, move, align and reshape hotbars and HUD elements with the mouse, save layout points |
-| **Macros** | Create bar, craft and class macros, sort and edit macros |
+| **Macros** | Create bar, craft and class macros, sort and edit macros. Bar macros can apply to all characters or just one, the source class is set per character and asked for after a sync |
 | **Sets** | Sort gear sets and drag them between groups (**Sets** → **Groups** → **Manage groups**) |
 | **Backup** | Back up characters, restore them and load them on another PC, save installed Dalamud plugins and bring them back |
 
@@ -110,7 +110,7 @@ Under "Restore" on the same page you load either of them again. "Manage backups 
 
 ### Saving plugins and bringing them back
 
-For a new PC or a reinstall: "Backup" tab, page "Plugins". The list stays in the plugin or goes into a file with "Save as ...", optionally also into the ZIP with the characters. Load it on the new PC under "Restore", tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. In the file you can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. Addresses and settings can contain personal access data, so don't share the file.
+For a new PC or a reinstall: "Backup" tab, page "Plugins". The list stays in the plugin or goes into a file with "Save as ...", optionally also into the ZIP with the characters. Load it on the new PC under "Restore", tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. In the file you can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. If a plugin offers collected data, it is backed up too and added when you restore, without replacing what is there. Addresses and settings can contain personal access data, so don't share the file.
 
 ### Settings
 
@@ -129,7 +129,7 @@ For a new PC or a reinstall: "Backup" tab, page "Plugins". The list stays in the
 <!-- neu:start (generated from CHANGELOG.md) -->
 
 **Latest changes** (2026-12-30)
-- **New:** In the "Backup" tab, save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
+- **New:** Bar macros apply to all characters or only one, chosen per macro, after a sync you are asked which class the character takes its bars from, back up collected data of other plugins and add it again, if the plugin offers it, in the "Backup" tab, save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
 - **Improvements:** Backing up and restoring characters and plugins on one page each, in the plugin or as a file, hotbar changes are saved right away and can be reverted with "Undo", show macros now display the bar for 5 seconds by default, clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
 - **Hotfix:** Single plugins can now really be ticked when bringing them back, outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 
